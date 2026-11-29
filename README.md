@@ -1,12 +1,12 @@
 <div align="center"> 
 
- 𑣲 my ata book
+ 
 
-[✎ ✉︎ ꒱](https://chinchillamzen.atabook.org/) 
+[atabook](https://chinchillamzen.atabook.org/) 
 
 [strawpage](https://mzennemwowoowowww.straw.page/)
 
-[sign my tree ](https://decomytree.net/t/6g9SD5) 
+[tree ](https://decomytree.net/t/6g9SD5) 
 
 
 <p align="center">
