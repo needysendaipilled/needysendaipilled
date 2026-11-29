@@ -4,9 +4,9 @@
 
 [✎ ✉︎ ꒱](https://chinchillamzen.atabook.org/) 
 
-[strawpage](https://mzennemwowoowowww.straw.page/)</div>
+[strawpage](https://mzennemwowoowowww.straw.page/)
 
-[sign my tree ](https://decomytree.net/t/6g9SD5)</div>
+[sign my tree ](https://decomytree.net/t/6g9SD5) 
 
 
 <p align="center">
